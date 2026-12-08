@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhotoGallery</title>
+    <style>
+        *{
+            margin:0px;
+            padding:0px;
+        }
+             body{
+        font-family: Arial, sans-serif;
+        background-color: #f1faee;
+        }
+        
+        header{
+            display: flex; 
+            flex-direction: column;
+            align-items: center;
+            color: #33783e;
+            background-color:#db3c10 ;
+        }
+        header:hover{
+            color:#91df30;
+            background-color: #d8f3dc;
+            transform: scale(1.1);
+        }
+        header h1:hover{
+            color:#1b4332;
+            background-color: #d8f3dc;
+            transform:scale(1.1);
+        }
+        
+        section{
+            margin: 15px;
+            padding: 10px;
+            min-height: 100vh;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        section img{
+            height: 250px;
+             object-fit: cover;
+            min-width: 250px;
+            max-width: 400px;
+            flex-grow:1;
+            border-radius: 5%;
+            box-shadow: 5px 6px 12px rgba(1, 2, 2, 0.501);
+            transition:all 0.3s ease;
+            cursor:pointer;
+        }
+        section img:hover{
+            transform:rotate(-2deg) scale(1.1);
+            box-shadow:2px 3px 6px rgba(1,0,4,0.3);
+
+        }
+        section img:nth-child(2n+1):hover{
+            transform:rotate(2deg) scale(1.08);
+        }
+
+        
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Wonders of Nature</h1>
+        <h2>Lets Explore....</h2>
+    </header>
+    <section>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi6CReeURvAblBotzwEnNXxHE4caglntzAvzT6YWpEEyDNsS7LMGWujoY&s=10" alt="Trees">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT5giznOALkqKO1rlNB6y1B0EMxnTQ0bxW8dO4yOENCqTnR5DL3LfM3ro&s=10" alt="leaves" loading="lazy">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgWBFxgnjrMrLcKRDTLF0zBfqBX6TQlTkSSjabcsf4AOREZbxOqr02kwE&s=10" loading="lazy">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7SNubcXchbncAYNUKjV9MfGh2KrEU8fnv6wcELKDLlGoGx_qtz5lcnjZ7&s=10" loading="lazy">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXymeeUSIppktgrxrjunMGMzzevATrkRL4t1CVBmjqtQ&s=10g" alt="Fog" loading="lazy">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqDKZWSbKnH3uJ2CsTrl-tv5wHU58Y_Y3SVprIanu9f6tm4MqsrnMJz_rg&s=10" alt="chill" loading="yoo">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNxMDBf5nS1XhPssccgtf0FOQxt0g-8CqVFv39ZCUuaaugCHQmKwVQR_s&s=10" alt="Peacock" loading="lazy">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-zk5HjhT81mEyLAjq9GuJ5Lg7ldMtFqramtTrgQZ83eIGjKOTGPyVUkmq&s=10" alt="Mountain" loading="lazy">
+    
+    </section>
+    
+</body>
+</html>
